@@ -1,5 +1,5 @@
 ---
-title: "Quickdrive v1.1.0 (Build 27300929) (online fixed) [drifty repack]"
+title: "Quickdrive v1.5.0 (Build 27364016) (online fixed) [drifty repack]"
 datePublished: 2026-12-11T02:25:30.371Z
 cuid: cmxid5xqe000008l685lthl8r
 slug: quickdrive-drifty-repack
@@ -9,10 +9,10 @@ cover: https://cdn.hashnode.com/uploads/covers/65a52c03437cae73bc3b6c71/80778649
 
 Nothing re-encoded, nothing compressed. This is a Steam install cracked and packed into a 7zip file.
 
-Download Size: 221 MB
+Download Size: 321 MB
 
-Unpacked Size: 366 MB
+Unpacked Size: 388 MB
 
 Have Steam open in the background and click on "Quickdrive.exe" to play.
 
-Links: - <https://bin.003274.xyz/?3841cec13daf5c26#8zcnKYc3QFehmnJsc3XwRDYRw2AG9ENDbqgWynzfG5YA>
+Links: - <https://bin.003274.xyz/?ceb3a1a97d2e9e79#9Xi3tgzJEvoXtAaSzjpA7a3W9YySp6fAXbCzNZ3ttNtv>
