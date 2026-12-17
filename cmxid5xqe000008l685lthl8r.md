@@ -1,5 +1,5 @@
 ---
-title: "Quickdrive v1.6.0 (Build 27392778) (online fixed) [drifty repack]"
+title: "Quickdrive v1.7.0 (Build 27438935) (online fixed) [drifty repack]"
 datePublished: 2026-12-11T02:25:30.371Z
 cuid: cmxid5xqe000008l685lthl8r
 slug: quickdrive-drifty-repack
@@ -15,4 +15,4 @@ Unpacked Size: 393 MB
 
 Have Steam open in the background and click on "Quickdrive.exe" to play.
 
-Links: - <https://bin.003274.xyz/?1777c9dbf206182f#5h5GhRVB5XWXjkmMWdLw82ZxN4HGFmYar2MaoscmEZqV>
+Links: - <https://bin.003274.xyz/?d8cb0f0e5bd924fc#8Lnb8mu5BUL4vzSfuRcKBiKXxdLFMvob9aHf1Ztx5jMc>
