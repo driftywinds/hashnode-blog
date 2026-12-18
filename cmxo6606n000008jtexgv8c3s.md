@@ -1,5 +1,5 @@
 ---
-title: "Pathogenic v1.5.6 (Build 27451663) (online fixed) [drifty repack]"
+title: "Pathogenic v1.5.7 (Build 27488147) (online fixed) [drifty repack]"
 datePublished: 2026-12-15T03:56:13.287Z
 cuid: cmxo6606n000008jtexgv8c3s
 slug: pathogenic-drifty-repack
@@ -15,4 +15,4 @@ Unpacked Size: 1.56 GB
 
 Have Steam open in the background and click on "pathogenic.exe" to play.
 
-Links: - <https://bin.003274.xyz/?8d8835669a17aeba#6bMTB3397gpDGd4npsFpF5AmYU7VCDUYryTEybN5np4H>
+Links: - <https://bin.003274.xyz/?0ce83ddf9257b8d4#9YAFoKrG8UB3dZZRZRoPCSpUz99FcMmf21SjABS4cDE>
