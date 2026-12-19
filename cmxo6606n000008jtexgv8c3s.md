@@ -15,4 +15,4 @@ Unpacked Size: 1.56 GB
 
 Have Steam open in the background and click on "pathogenic.exe" to play.
 
-Links: - <https://bin.003274.xyz/?0ce83ddf9257b8d4#9YAFoKrG8UB3dZZRZRoPCSpUz99FcMmf21SjABS4cDE>
+Links: - <https://bin.003274.xyz/?67c8f82ba7db8f37#7wDfGdpaYje1xwMBMr3HjHytnDfNqnzaWEqJaqyqgBeT>
